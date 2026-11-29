@@ -1,8 +1,8 @@
 # Ainthrmo
 
-Founder building practical SaaS products through hands-on development, customer discovery, and real-world feedback.
+Product builder focused on turning practical ideas into useful software products through hands-on development, product decisions, and real-world feedback.
 
-Currently focused on taking MOSS MENU from product development to a small, carefully managed restaurant pilot.
+Currently building **MOSS MENU**, a managed digital menu service for restaurants, while growing my skills in full-stack development and the systems behind shipping reliable products.
 
 ## Currently Building
 
