@@ -1,4 +1,4 @@
-# Hi, I'm Aindra Moh 👋
+# Hi, I'm Aindra Moh 
 
 **Founder of Moss Menu** · Solo product builder · Myanmar
 
@@ -12,3 +12,8 @@ digital QR menu for cafés, restaurants and bars.
 
 ## Tech I work with
 Next.js · React · TypeScript · Tailwind CSS · Supabase
+
+## Learning product design
+Founder of Moss Menu, now studying product and web design.
+- Practicing: user research, user flows, wireframes.
+- Working on: a case study of the Moss Menu diner experience
